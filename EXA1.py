@@ -9,7 +9,7 @@ result = base ** exponent
 final_result = result * multiplier
 print(final_result)
 #exercices 3 
-my_name = "Gemini"
+my_name = "imad"
 
 user_name = input("What's your name? ").strip().title()
 
